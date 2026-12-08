@@ -1,0 +1,386 @@
+[
+  {
+    "name": "ProStriker English Willow Cricket Bat",
+    "description": "Grade-A English willow cricket bat with thick sweet spot, 9-piece cane handle, and anti-scuff sheet. Built for power hitters and club-level tournaments.",
+    "price": 189,
+    "stock": 18,
+    "category": "cricket",
+    "subCategory": "bats",
+    "brand": "ProStriker",
+    "images": [
+      "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Short Handle (SH)", "Long Handle (LH)"],
+    "rating": 4.9,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "MatchDay Leather Cricket Ball (Pack of 2)",
+    "description": "4-piece hand-stitched alum-tanned leather cricket balls with prominent seam for swing and spin bowlers.",
+    "price": 34,
+    "stock": 40,
+    "category": "cricket",
+    "subCategory": "balls",
+    "brand": "ProStriker",
+    "images": [
+      "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Red Leather", "White Day-Night"],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Apex Pro Batting Gloves & Pads Combo",
+    "description": "Ultra-lightweight high-density foam batting pads and split-finger leather palm gloves for maximum protection and mobility.",
+    "price": 95,
+    "stock": 4,
+    "category": "cricket",
+    "subCategory": "protective-gear",
+    "brand": "ApexSport",
+    "images": [
+      "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Adult - Right Hand", "Adult - Left Hand", "Youth"],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Titan Pro Cricket Helmet with Titanium Grill",
+    "description": "High-impact ABS shell with breathable EVA padding and adjustable titanium faceguard meeting international safety standards.",
+    "price": 110,
+    "stock": 14,
+    "category": "cricket",
+    "subCategory": "protective-gear",
+    "brand": "ProStriker",
+    "images": [
+      "https://images.unsplash.com/photo-1589801258579-18e091f4ca26?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Navy - M", "Navy - L", "Black - L"],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "FIFA-Grade Match Football Size 5",
+    "description": "Thermally bonded seamless PU match football with textured aerodynamics, butyl bladder for air retention, and all-weather grip.",
+    "price": 49,
+    "stock": 32,
+    "category": "football",
+    "subCategory": "footballs",
+    "brand": "KickOff",
+    "images": [
+      "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Size 5 - Match White", "Size 5 - Neon Volt"],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Velocity Turf Football Cleats",
+    "description": "Lightweight synthetic upper with micro-textured ball control zones and multi-ground stud plate for explosive pitch acceleration.",
+    "price": 115,
+    "stock": 22,
+    "category": "football",
+    "subCategory": "cleats",
+    "brand": "KickOff",
+    "images": [
+      "https://images.unsplash.com/photo-1511886929837-354d827aae26?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["UK 8", "UK 9", "UK 10", "UK 11"],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "GripLock Pro Goalkeeper Gloves",
+    "description": "4mm German contact latex palm with finger-save spines and double-wrap elastic wrist strap for confident shot-stopping.",
+    "price": 54,
+    "stock": 19,
+    "category": "football",
+    "subCategory": "goalkeeper",
+    "brand": "KickOff",
+    "images": [
+      "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Size 8", "Size 9", "Size 10"],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "AeroSmash Carbon Badminton Racket",
+    "description": "Full high-modulus graphite frame weighing only 82g (4U) with isometric head shape and pre-strung 26 lbs tension for rapid smashes.",
+    "price": 79,
+    "stock": 25,
+    "category": "badminton",
+    "subCategory": "rackets",
+    "brand": "AeroSmash",
+    "images": [
+      "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["4U-G5 Black/Emerald", "4U-G5 Navy/Gold"],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Tourney Feather Shuttlecocks (Tube of 12)",
+    "description": "Tournament-grade duck feather shuttlecocks with natural cork base for consistent flight trajectory and durability.",
+    "price": 26,
+    "stock": 50,
+    "category": "badminton",
+    "subCategory": "shuttlecocks",
+    "brand": "AeroSmash",
+    "images": [
+      "https://images.unsplash.com/photo-1613918108466-292b78a8ef95?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Speed 77 (Medium)", "Speed 78 (Fast)"],
+    "rating": 4.5,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "CourtMaster Pro Carbon Tennis Racket",
+    "description": "300g balanced graphite tennis racket with 100 sq.in. head size and vibration-dampening grip for crisp baseline topspin.",
+    "price": 149,
+    "stock": 15,
+    "category": "tennis",
+    "subCategory": "rackets",
+    "brand": "CourtMaster",
+    "images": [
+      "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Grip 4 1/4 (L2)", "Grip 4 3/8 (L3)"],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "GrandSlam Pressurized Tennis Balls (6 Cans)",
+    "description": "18 ITF-approved all-court felt tennis balls engineered for consistent bounce on hard, clay, and grass courts.",
+    "price": 36,
+    "stock": 38,
+    "category": "tennis",
+    "subCategory": "balls",
+    "brand": "CourtMaster",
+    "images": [
+      "https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["6-Can Case (18 Balls)"],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "SlamCourt Composite Leather Basketball",
+    "description": "Official Size 7 indoor/outdoor composite leather basketball with deep channel pebbles for superior dribbling and shooting control.",
+    "price": 45,
+    "stock": 28,
+    "category": "basketball",
+    "subCategory": "basketballs",
+    "brand": "SlamCourt",
+    "images": [
+      "https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Size 7 (Official)", "Size 6 (Intermediate)"],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "AirElevate High-Top Basketball Shoes",
+    "description": "Ankle-locking knit collar with responsive forefoot air cushioning and herringbone rubber outsole for sharp court cuts.",
+    "price": 129,
+    "stock": 12,
+    "category": "basketball",
+    "subCategory": "shoes",
+    "brand": "SlamCourt",
+    "images": [
+      "https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Black/Emerald - US 9", "Black/Emerald - US 10", "White/Red - US 11"],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "HexCore Rubber Dumbbell Pair (10kg x 2)",
+    "description": "Heavy-duty cast iron dumbbells encased in anti-roll virgin rubber with ergonomic knurled chrome handles for home & gym workouts.",
+    "price": 84,
+    "stock": 14,
+    "category": "fitness",
+    "subCategory": "dumbbells",
+    "brand": "IronPulse",
+    "images": [
+      "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["5kg Pair", "10kg Pair", "15kg Pair"],
+    "rating": 4.9,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Cast Iron Competition Kettlebell 16kg",
+    "description": "Single-piece gravity-cast iron kettlebell with flat machined base and color-coded matte powder coat for swings and Turkish get-ups.",
+    "price": 59,
+    "stock": 20,
+    "category": "fitness",
+    "subCategory": "kettlebells",
+    "brand": "IronPulse",
+    "images": [
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["12kg", "16kg", "20kg"],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "GripFlow Non-Slip Yoga & Training Mat",
+    "description": "6mm high-density eco-TPE exercise mat with dual-sided anti-slip texture, alignment lines, and carry strap.",
+    "price": 39,
+    "stock": 35,
+    "category": "fitness",
+    "subCategory": "mats",
+    "brand": "IronPulse",
+    "images": [
+      "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Midnight Black", "Forest Green", "Slate Blue"],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "PowerLoop Resistance Bands Set (5 Levels)",
+    "description": "100% natural latex pull-up and strength training bands ranging from 10 lbs to 125 lbs resistance with door anchor.",
+    "price": 29,
+    "stock": 3,
+    "category": "fitness",
+    "subCategory": "resistance-bands",
+    "brand": "IronPulse",
+    "images": [
+      "https://images.unsplash.com/photo-1598289431512-b97b0917aff7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["5-Band Full Kit"],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "SpeedRope Pro Ball-Bearing Jump Rope",
+    "description": "360-degree dual ball-bearing aluminum handles with tangle-free steel cable for HIIT, boxing, and CrossFit conditioning.",
+    "price": 22,
+    "stock": 42,
+    "category": "fitness",
+    "subCategory": "accessories",
+    "brand": "IronPulse",
+    "images": [
+      "https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Black/Silver", "Emerald/Black"],
+    "rating": 4.5,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Stride Cloud Marathon Running Shoes",
+    "description": "Responsive dual-density nitrogen-infused foam midsole with breathable engineered mesh upper built for road races and daily training.",
+    "price": 135,
+    "stock": 0,
+    "category": "running",
+    "subCategory": "shoes",
+    "brand": "Stride",
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Crimson/White - US 9", "Crimson/White - US 10"],
+    "rating": 4.5,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "TrailBlaze All-Terrain Running Shoes",
+    "description": "Vibram-inspired 5mm lug outsole with rock-plate protection and water-repellent ripstop upper for rugged trail runs.",
+    "price": 142,
+    "stock": 17,
+    "category": "running",
+    "subCategory": "shoes",
+    "brand": "Stride",
+    "images": [
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Slate/Lime - US 9", "Slate/Lime - US 10", "Slate/Lime - US 11"],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "DryFit Pro Compression Training Tee",
+    "description": "4-way stretch moisture-wicking athletic t-shirt with flatlock seams and breathable mesh back panel for intense cardio sessions.",
+    "price": 32,
+    "stock": 45,
+    "category": "running",
+    "subCategory": "apparel",
+    "brand": "Stride",
+    "images": [
+      "https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Black - M", "Black - L", "Navy - M", "Navy - L"],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "PaceTracker GPS Sports Watch",
+    "description": "Lightweight AMOLED sports watch with dual-band GPS, heart-rate zones, VO2 max tracking, and 14-day battery life.",
+    "price": 179,
+    "stock": 11,
+    "category": "running",
+    "subCategory": "wearables",
+    "brand": "Stride",
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["44mm Carbon Black", "44mm Titanium"],
+    "rating": 4.9,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "AeroVent Road Cycling Helmet",
+    "description": "In-mold polycarbonate shell with EPS impact liner, 22 wind-tunnel cooling vents, and dial-fit retention system.",
+    "price": 68,
+    "stock": 16,
+    "category": "cycling",
+    "subCategory": "helmets",
+    "brand": "VeloPeak",
+    "images": [
+      "https://images.unsplash.com/photo-1557803175-2d5c1dca7d1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Matte Black (M/L)", "Arctic White (M/L)"],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "HydroGrip Insulated Sports Bottle & Cage",
+    "description": "750ml BPA-free insulated squeeze water bottle paired with an ultra-light carbon-composite frame cage.",
+    "price": 24,
+    "stock": 5,
+    "category": "cycling",
+    "subCategory": "accessories",
+    "brand": "VeloPeak",
+    "images": [
+      "https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["750ml Stealth Black", "750ml Emerald"],
+    "rating": 4.4,
+    "numReviews": 0,
+    "isActive": true
+  }
+]
