@@ -31,8 +31,7 @@ It combines a fast, SEO-friendly **Storefront** (Server Components, ISR/SSG, Zus
 | :--- | :--- |
 | **Live Storefront** | [https://athletix-sport.vercel.app/](https://athletix-sport.vercel.app/) |
 | **Admin Dashboard** | [https://athletix-sport.vercel.app/admin](https://athletix-sport.vercel.app/admin) |
-| **Admin Test Login** | `admin@novacart.com` / `Admin@123456` |
-| **Customer Test Login** | `customer@novacart.com` / `Customer@123456` |
+
 
 ---
 
